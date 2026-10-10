@@ -2,6 +2,7 @@
 #include "hardware/gpio.h"
 #include <stdio.h>
 #include "led.h"
+#include "log.h"
 
 const uint BUTTON_PIN = 24;
 const uint DEBOUNCE_MS = 20;
@@ -11,14 +12,20 @@ void handle_command(int command)
     if (command == 'e')
     {
         led_set(true);
+        LOG_INF("led on\n");
     }
     else if (command == 'd')
     {
         led_set(false);
+        LOG_INF("led off\n");
+    }
+    else if (command == 'v')
+    {
+        log_version();
     }
     else
     {
-        printf("unknown command: %c\n", command);
+        LOG_ERR("unknown command: %c\n", command);
     }
 }
 
@@ -43,7 +50,7 @@ int main()
     while (1)
     {
         bool current = get_button_debounce(BUTTON_PIN);
-        
+
         if (previous == true && current == false)
         {
             led_toggle();
@@ -57,6 +64,7 @@ int main()
             continue;
         }
 
+        LOG_DBG("got %c\n", command);
         handle_command(command);
     }
     return 0;
