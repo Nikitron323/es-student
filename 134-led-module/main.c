@@ -1,6 +1,7 @@
 #include "pico/stdlib.h"
 #include "hardware/gpio.h"
 #include <stdio.h>
+#include "device.h"
 #include "led.h"
 #include "log.h"
 
@@ -18,6 +19,10 @@ void handle_command(int command)
     {
         led_set(false);
         LOG_INF("led off\n");
+    }
+    else if (command == 'i')
+    {
+        device_info();
     }
     else if (command == 'v')
     {
@@ -64,7 +69,10 @@ int main()
             continue;
         }
 
-        LOG_DBG("got %c\n", command);
+        if (command != 'i' && command != 'v')
+        {
+            LOG_DBG("got %c\n", command);
+        }
         handle_command(command);
     }
     return 0;
