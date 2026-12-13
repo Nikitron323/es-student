@@ -7,6 +7,8 @@ const uint BUTTON_PIN = 24;
 
 const uint DEBOUNCE_MS = 20;
 
+void set_led(bool on);
+
 bool handle_command(int command, bool led)
 {
     if (command == 'e')
@@ -56,7 +58,7 @@ int main()
     while (1)
     {
         bool current = get_button_debounce(BUTTON_PIN);
-        
+
         if (previous == true && current == false)
         {
             led = !led;
