@@ -3,40 +3,45 @@
 устройство: 2e8a:000a
 серийный номер: 500315196058780C
 порт: /dev/ttyACM0
-начало: 2026-12-14T14:22:36
+начало: 2026-12-14T14:31:53
    0.000 --> boot_info
    0.001 <-- boot_info
    0.001 <-- vector table   0x10000100
    0.002 <-- stack top    0x20042000
    0.002 <-- reset        0x100001f7
    0.002 <-- reset (even) 0x100001f6
-   0.002 <-- gpio in        0xd0000004
-   0.002 <-- led bit      0
-   0.002 <-- gpio_get     0
-   2.004 --> enable
-   2.005 <-- enable
-   2.005 <-- led on
-   2.005 <-- inf enable_led:17 led on
-   4.008 --> boot_info
-   4.008 <-- boot_info
-   4.009 <-- vector table   0x10000100
-   4.009 <-- stack top    0x20042000
-   4.009 <-- reset        0x100001f7
-   4.010 <-- reset (even) 0x100001f6
-   4.010 <-- gpio in        0xd0000004
-   4.011 <-- led bit      1
-   4.011 <-- gpio_get     1
-   6.013 --> disable
-   6.013 <-- disable
-   6.013 <-- led off
-   6.013 <-- inf disable_led:23 led off
-   8.015 --> boot_info
-   8.016 <-- boot_info
-   8.016 <-- vector table   0x10000100
-   8.016 <-- stack top    0x20042000
-   8.017 <-- reset        0x100001f7
-   8.017 <-- reset (even) 0x100001f6
-   8.017 <-- gpio in        0xd0000004
-   8.017 <-- led bit      0
-   8.017 <-- gpio_get     0
-итог: отправлено команд 5, принято строк 30
+   0.003 <-- gpio in        0xd0000004
+   0.003 <-- led bit      0
+   0.003 <-- gpio_get     0
+   0.004 <-- err handle_command:57 unknown command: boot_info
+   2.009 --> enable
+   2.009 <-- enable
+   2.009 <-- led on
+   2.009 <-- inf enable_led:17 led on
+   2.010 <-- err handle_command:57 unknown command: enable
+   4.012 --> boot_info
+   4.012 <-- boot_info
+   4.013 <-- vector table   0x10000100
+   4.013 <-- stack top    0x20042000
+   4.013 <-- reset        0x100001f7
+   4.014 <-- reset (even) 0x100001f6
+   4.014 <-- gpio in        0xd0000004
+   4.015 <-- led bit      1
+   4.015 <-- gpio_get     1
+   4.016 <-- err handle_command:57 unknown command: boot_info
+   6.018 --> disable
+   6.019 <-- disable
+   6.019 <-- led off
+   6.019 <-- inf disable_led:23 led off
+   6.020 <-- err handle_command:57 unknown command: disable
+   8.022 --> boot_info
+   8.023 <-- boot_info
+   8.023 <-- vector table   0x10000100
+   8.023 <-- stack top    0x20042000
+   8.024 <-- reset        0x100001f7
+   8.024 <-- reset (even) 0x100001f6
+   8.025 <-- gpio in        0xd0000004
+   8.025 <-- led bit      0
+   8.025 <-- gpio_get     0
+   8.026 <-- err handle_command:57 unknown command: boot_info
+итог: отправлено команд 5, принято строк 35

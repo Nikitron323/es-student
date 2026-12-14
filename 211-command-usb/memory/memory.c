@@ -38,7 +38,7 @@ static uintptr_t region(const char *name, uintptr_t start, uintptr_t end)
 
 void mem_info(void)
 {
-    const uintptr_t flash_start = (uintptr_t)&__flash_binary_start;
+    const uintptr_t flash_start = XIP_BASE;
     const uintptr_t flash_end = flash_start + PICO_FLASH_SIZE_BYTES;
     const uintptr_t image_end = (uintptr_t)&__flash_binary_end;
     const uintptr_t data_size = (uintptr_t)&__data_end__ - (uintptr_t)&__data_start__;
@@ -47,7 +47,7 @@ void mem_info(void)
     region("flash", flash_start, flash_end);
     region("sram", SRAM_BASE, (uintptr_t)&__StackTop);
     region("rom", ROM_BASE, ROM_BASE + 16u * 1024u);
-    const uintptr_t image = region("image", flash_start, image_end);
+    const uintptr_t image = region("image", (uintptr_t)&__flash_binary_start, image_end);
     const uintptr_t free_flash = region("free", image_end, flash_end);
     const uintptr_t boot = region("boot2", (uintptr_t)&__boot2_start__, (uintptr_t)&__boot2_end__);
     const uintptr_t text = region("text", (uintptr_t)&__boot2_end__, (uintptr_t)&__etext);
