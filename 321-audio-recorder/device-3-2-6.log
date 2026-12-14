@@ -1,0 +1,87 @@
+задание: 3.2.6
+проект: 321-audio-recorder
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T18:34:51
+   0.000 --> 
+   0.502 --> help
+   0.503 <-- help
+   0.503 <-- help             list of commands
+   0.503 <-- info             device passport
+   0.503 <-- uptime           time since reset
+   0.503 <-- led_enable       led on
+   0.503 <-- led_disable      led off
+   0.503 <-- led_blink        led blink
+   0.503 <-- led_period       led peruid ms: led_period [period]
+   0.504 <-- button           button status
+   0.504 <-- pi_start         start calculate pi: pi_start [terms]
+   0.504 <-- pi               pi result
+   0.504 <-- profiling        profiling
+   0.504 <-- profiling_reset  profiling reset
+   0.504 <-- get_voltage      voltage on GP26, ADC input 0
+   0.505 <-- get_temp         chip temperature, degrees Celsius
+   0.505 <-- tm_start         telemetry start [period]
+   0.505 <-- tm_stop          telemetry stop [period]
+   0.505 <-- charge_on        charge on
+   0.505 <-- charge_off       charge off
+   0.505 <-- timer_blink_start blink led by timer: timer_blink_start <period_ms>
+   0.505 <-- timer_blink_stop stop timer blink, number of toggles
+   0.505 <-- cap_start        capture start <N> <period_us>
+   0.505 <-- cap_dump         capture start
+   0.505 <-- dma_cap          capture start
+   0.505 <-- stream_start     stream start [8|16]
+   0.505 <-- stream_stop      stream start
+   0.505 <-- generate_tone    generate tone <Hz>
+   0.556 <-- hang             hang: forever loop
+   0.556 <-- wdt_enable       hang: forever loop
+   0.556 <-- reset_reason     hang: forever loop
+   0.556 <-- mic_bias         mic bias
+   0.556 <-- mic_level        nic lecel [<ms>]
+   1.509 --> info
+   1.559 <-- info
+   1.559 <-- name: es-recorder
+   1.559 <-- version: 1.0.0
+   1.559 <-- project: 321-audio-recorder
+   1.559 <-- repo: https://github.com/Nikitron323/es-student
+   1.559 <-- board: pico
+   1.559 <-- serial: 500315196058780C
+   1.559 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.559 <-- pico-sdk: 2.3.0
+   2.512 --> reset_reason
+   2.562 <-- reset_reason
+   2.562 <-- reset: other, restarts 0
+   3.014 --> wdt_enable 9000
+   3.064 <-- wdt_enable 9000
+   3.064 <-- error: timeout_ms must be 1..8388
+   3.515 --> wdt_enable 2000
+   3.566 <-- wdt_enable 2000
+   3.566 <-- wdt: enabled, timeout 2000 ms
+   4.017 --> uptime
+   4.067 <-- uptime
+   4.067 <-- uptime: 82606 ms
+   7.026 --> uptime
+   7.077 <-- uptime
+   7.077 <-- uptime: 85615 ms
+   7.528 --> hang
+   7.578 <-- hang
+   7.578 <-- hang: superloop stopped
+   8.545 --- ждём перезапуска платы
+  10.670 --- плата снова на связи
+  10.670 --> reset_reason
+  10.720 <-- reset_reason
+  10.720 <-- reset: watchdog, restarts 1
+  11.172 --> uptime
+  11.222 <-- uptime
+  11.222 <-- uptime: 1619 ms
+  11.674 --> info
+  11.724 <-- info
+  11.724 <-- name: es-recorder
+  11.724 <-- version: 1.0.0
+  11.724 <-- project: 321-audio-recorder
+  11.724 <-- repo: https://github.com/Nikitron323/es-student
+  11.724 <-- board: pico
+  11.724 <-- serial: 500315196058780C
+  11.724 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+  11.724 <-- pico-sdk: 2.3.0
+итог: отправлено кадров 12, принято строк 66
