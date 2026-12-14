@@ -1,0 +1,47 @@
+задание: 3.1.1
+проект: 311-adc
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T17:43:26
+   0.000 --> 
+   0.502 --> help
+   0.503 <-- help
+   0.504 <-- help             list of commands
+   0.504 <-- info             device passport
+   0.504 <-- uptime           time since reset
+   0.504 <-- led_enable       led on
+   0.504 <-- led_disable      led off
+   0.504 <-- led_blink        led blink
+   0.504 <-- led_period       led peruid ms: led_period [period]
+   0.504 <-- button           button status
+   0.504 <-- pi_start         start calculate pi: pi_start [terms]
+   0.504 <-- pi               pi result
+   0.504 <-- profiling        profiling
+   0.504 <-- profiling_reset  profiling reset
+   0.504 <-- get_voltage      voltage on GP26, ADC input 0
+   0.554 <-- get_temp         chip temperature, degrees Celsius
+   0.554 <-- tm_start         telemetry start [period]
+   0.554 <-- tm_stop          telemetry stop [period]
+   0.554 <-- charge_on        charge on
+   0.554 <-- charge_off       charge off
+   1.508 --> info
+   1.558 <-- info
+   1.558 <-- name: 311-adc
+   1.558 <-- version: 1.1.0
+   1.558 <-- project: 311-adc
+   1.558 <-- repo: https://github.com/Nikitron323/es-student
+   1.558 <-- board: pico
+   1.558 <-- serial: 500315196058780C
+   1.558 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   1.558 <-- pico-sdk: 2.3.0
+   2.511 --> get_voltage
+   2.561 <-- get_voltage
+   2.561 <-- voltage: 0.494 V
+   3.515 --> get_voltage
+   3.565 <-- get_voltage
+   3.565 <-- voltage: 0.491 V
+   4.519 --> get_voltage
+   4.569 <-- get_voltage
+   4.569 <-- voltage: 0.540 V
+итог: отправлено кадров 6, принято строк 34
