@@ -1,4 +1,5 @@
 #include "clock.h"
+#include "log.h"
 
 #include <inttypes.h>
 #include <stdio.h>
@@ -42,7 +43,7 @@ static void clk_sys_set(uint32_t khz)
     }
     else
     {
-        printf("error: cannot set clk_sys to %" PRIu32 " kHz\n", khz);
+        LOG_ERR("cannot set clk_sys to %" PRIu32 " kHz\n", khz);
     }
 }
 
