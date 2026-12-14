@@ -1,0 +1,42 @@
+задание: 2.1.6
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T14:14:49
+   0.000 --> boot_info
+   0.001 <-- boot_info
+   0.001 <-- vector table   0x10000100
+   0.002 <-- stack top    0x20042000
+   0.002 <-- reset        0x100001f7
+   0.002 <-- reset (even) 0x100001f6
+   0.003 <-- gpio in        0xd0000004
+   0.003 <-- led bit      0
+   0.003 <-- gpio_get     0
+   2.006 --> enable
+   2.006 <-- enable
+   2.006 <-- led on
+   2.007 <-- inf enable_led:17 led on
+   4.009 --> boot_info
+   4.009 <-- boot_info
+   4.010 <-- vector table   0x10000100
+   4.010 <-- stack top    0x20042000
+   4.010 <-- reset        0x100001f7
+   4.010 <-- reset (even) 0x100001f6
+   4.010 <-- gpio in        0xd0000004
+   4.011 <-- led bit      1
+   4.011 <-- gpio_get     1
+   6.013 --> disable
+   6.013 <-- disable
+   6.013 <-- led off
+   6.014 <-- inf disable_led:23 led off
+   8.015 --> boot_info
+   8.016 <-- boot_info
+   8.016 <-- vector table   0x10000100
+   8.017 <-- stack top    0x20042000
+   8.017 <-- reset        0x100001f7
+   8.017 <-- reset (even) 0x100001f6
+   8.017 <-- gpio in        0xd0000004
+   8.017 <-- led bit      0
+   8.018 <-- gpio_get     0
+итог: отправлено команд 5, принято строк 30

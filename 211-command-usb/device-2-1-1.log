@@ -1,0 +1,26 @@
+задание: 2.1.1
+проект: 211-command-usb
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T14:13:44
+   0.000 --> enable
+   0.001 <-- enable
+   0.001 <-- led on
+   0.001 <-- inf enable_led:17 led on
+   2.003 --> disable
+   2.004 <-- disable
+   2.004 <-- led off
+   2.004 <-- inf disable_led:23 led off
+   4.007 --> info
+   4.007 <-- info
+   4.008 <-- project: 211-command-usb
+   4.008 <-- repo: https://github.com/Nikitron323/es-student
+   4.009 <-- board: pico
+   4.009 <-- serial: 500315196058780C
+   4.010 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   4.010 <-- pico-sdk: 2.3.0
+   6.012 --> nosuchcommand
+   6.013 <-- nosuchcommand
+   6.014 <-- err handle_command:59 unknown command: nosuchcommand
+итог: отправлено команд 4, принято строк 15
