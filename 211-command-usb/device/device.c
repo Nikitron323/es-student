@@ -11,6 +11,7 @@
 
 void device_info(void)
 {
+    puts("struct address size offset value");
     char serial[PICO_UNIQUE_BOARD_ID_SIZE_BYTES * 2 + 1];
     pico_get_unique_board_id_string(serial, sizeof(serial));
 
@@ -52,8 +53,7 @@ void dev_info(void)
     printf("- %-13s 0x%08" PRIxPTR " %5zu %6zu %s\n",
            "name", (uintptr_t)&device_card.name, sizeof(device_card.name),
            offsetof(struct info_t, name), device_card.name);
-    const size_t fields = sizeof(device_card.version) + sizeof(device_card.revision)
-                        + sizeof(device_card.name);
-    printf("total: fields %zu, sizeof %zu, padding %zu\n",
+    const size_t fields = sizeof(device_card.version) + sizeof(device_card.revision) + sizeof(device_card.name);
+    printf("fields %zu, sizeof %zu, padding %zu\n",
            fields, sizeof(device_card), sizeof(device_card) - fields);
 }

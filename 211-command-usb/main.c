@@ -52,6 +52,7 @@ static void handle_command(const char *command)
             {
                 commands[index].handler();
             }
+            return;
         }
     }
     LOG_ERR("unknown command: %s\n", command);
