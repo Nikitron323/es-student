@@ -1,0 +1,55 @@
+задание: 2.2.2
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T15:03:41
+   0.001 --> uptime
+   0.001 <-- uptime
+   0.002 <-- uptime: 28425 ms
+   0.402 --> boot_info
+   0.403 <-- boot_info
+   0.403 <-- vector table   0x10000100
+   0.404 <-- stack top    0x20042000
+   0.404 <-- reset        0x100001f7
+   0.404 <-- reset (even) 0x100001f6
+   0.405 <-- gpio in        0xd0000004
+   0.405 <-- led bit      1
+   0.405 <-- gpio_get     1
+   0.807 --> uptime
+   0.807 <-- uptime
+   0.807 <-- uptime: 29231 ms
+   1.208 --> boot_info
+   1.208 <-- boot_info
+   1.209 <-- vector table   0x10000100
+   1.209 <-- stack top    0x20042000
+   1.209 <-- reset        0x100001f7
+   1.210 <-- reset (even) 0x100001f6
+   1.210 <-- gpio in        0xd0000004
+   1.210 <-- led bit      1
+   1.211 <-- gpio_get     1
+   1.611 --> uptime
+   1.612 <-- uptime
+   1.612 <-- uptime: 30036 ms
+   2.013 --> boot_info
+   2.013 <-- boot_info
+   2.014 <-- vector table   0x10000100
+   2.014 <-- stack top    0x20042000
+   2.015 <-- reset        0x100001f7
+   2.016 <-- reset (even) 0x100001f6
+   2.016 <-- gpio in        0xd0000004
+   2.016 <-- led bit      0
+   2.017 <-- gpio_get     0
+   2.418 --> uptime
+   2.421 <-- uptime
+   2.421 <-- uptime: 30842 ms
+   2.822 --> boot_info
+   2.822 <-- boot_info
+   2.822 <-- vector table   0x10000100
+   2.823 <-- stack top    0x20042000
+   2.823 <-- reset        0x100001f7
+   2.823 <-- reset (even) 0x100001f6
+   2.823 <-- gpio in        0xd0000004
+   2.823 <-- led bit      0
+   2.823 <-- gpio_get     0
+итог: отправлено команд 8, принято строк 40

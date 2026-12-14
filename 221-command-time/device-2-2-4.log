@@ -1,0 +1,29 @@
+задание: 2.2.4
+проект: 221-command-time
+устройство: 2e8a:000a
+серийный номер: 500315196058780C
+порт: /dev/ttyACM0
+начало: 2026-12-14T15:04:13
+   0.000 --> main_time_reset
+   0.001 <-- main_time_reset
+   0.001 <-- max reset
+   2.004 --> main_time_exec
+   2.005 <-- main_time_exec
+   2.005 <-- iteration avg 3.04 us, max 730 us
+   3.007 --> calc_pi
+   3.007 <-- calc_pi
+   6.593 <-- pi: 3.14159165
+   6.593 <-- time: 3584 ms
+   9.197 --> main_time_exec
+   9.197 <-- main_time_exec
+   9.198 <-- iteration avg 4.49 us, max 3585531 us
+  14.205 --> main_time_exec
+  14.206 <-- main_time_exec
+  14.206 <-- iteration avg 3.18 us, max 3585531 us
+  15.208 --> main_time_reset
+  15.208 <-- main_time_reset
+  15.209 <-- max reset
+  16.211 --> main_time_exec
+  16.212 <-- main_time_exec
+  16.212 <-- iteration avg 3.13 us, max 719 us
+итог: отправлено команд 7, принято строк 15
