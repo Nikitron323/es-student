@@ -3,44 +3,44 @@
 устройство: 2e8a:000a
 серийный номер: 500315196058780C
 порт: /dev/ttyACM0
-начало: 2026-12-14T14:31:53
+начало: 2026-12-14T14:36:05
    0.000 --> boot_info
    0.001 <-- boot_info
-   0.001 <-- vector table   0x10000100
+   0.002 <-- vector table   0x10000100
    0.002 <-- stack top    0x20042000
    0.002 <-- reset        0x100001f7
    0.002 <-- reset (even) 0x100001f6
    0.003 <-- gpio in        0xd0000004
    0.003 <-- led bit      0
    0.003 <-- gpio_get     0
-   0.004 <-- err handle_command:57 unknown command: boot_info
-   2.009 --> enable
-   2.009 <-- enable
-   2.009 <-- led on
-   2.009 <-- inf enable_led:17 led on
-   2.010 <-- err handle_command:57 unknown command: enable
-   4.012 --> boot_info
-   4.012 <-- boot_info
-   4.013 <-- vector table   0x10000100
-   4.013 <-- stack top    0x20042000
-   4.013 <-- reset        0x100001f7
-   4.014 <-- reset (even) 0x100001f6
-   4.014 <-- gpio in        0xd0000004
-   4.015 <-- led bit      1
-   4.015 <-- gpio_get     1
-   4.016 <-- err handle_command:57 unknown command: boot_info
+   0.003 <-- err handle_command:57 unknown command: boot_info
+   2.006 --> enable
+   2.006 <-- enable
+   2.006 <-- led on
+   2.007 <-- inf enable_led:17 led on
+   2.007 <-- err handle_command:57 unknown command: enable
+   4.010 --> boot_info
+   4.010 <-- boot_info
+   4.011 <-- vector table   0x10000100
+   4.011 <-- stack top    0x20042000
+   4.011 <-- reset        0x100001f7
+   4.012 <-- reset (even) 0x100001f6
+   4.012 <-- gpio in        0xd0000004
+   4.012 <-- led bit      1
+   4.013 <-- gpio_get     1
+   4.013 <-- err handle_command:57 unknown command: boot_info
    6.018 --> disable
-   6.019 <-- disable
-   6.019 <-- led off
+   6.018 <-- disable
+   6.018 <-- led off
    6.019 <-- inf disable_led:23 led off
-   6.020 <-- err handle_command:57 unknown command: disable
+   6.019 <-- err handle_command:57 unknown command: disable
    8.022 --> boot_info
    8.023 <-- boot_info
    8.023 <-- vector table   0x10000100
    8.023 <-- stack top    0x20042000
    8.024 <-- reset        0x100001f7
    8.024 <-- reset (even) 0x100001f6
-   8.025 <-- gpio in        0xd0000004
+   8.024 <-- gpio in        0xd0000004
    8.025 <-- led bit      0
    8.025 <-- gpio_get     0
    8.026 <-- err handle_command:57 unknown command: boot_info

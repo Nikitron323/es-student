@@ -66,10 +66,15 @@ void mem_info(void)
     printf("  ram free    %8" PRIuPTR " for heap and %" PRIuPTR " for stack\n", heap, stack);
 }
 
-static void print_instruction(const char *name, uintptr_t address)
+static void print_instruction(const char *name,
+                              uintptr_t address,
+                              uintptr_t code_address)
 {
-    const volatile uint16_t *instruction = (const volatile uint16_t *)(address & ~(uintptr_t)1);
-    printf("%-15s 0x%08" PRIxPTR "  0x%04x\n", name, address, (unsigned)*instruction);
+    const volatile uint16_t *instruction =
+        (const volatile uint16_t *)code_address;
+
+    printf("%-15s 0x%08" PRIxPTR "  0x%04x\n",
+           name, address, (unsigned)*instruction);
 }
 
 static void print_value(const char *name, const uint32_t *value)
@@ -79,8 +84,11 @@ static void print_value(const char *name, const uint32_t *value)
 
 void fw_info(void)
 {
-    print_instruction("main", (uintptr_t)main);
-    print_instruction("fw_info", (uintptr_t)fw_info);
+    const uintptr_t main_addr = (uintptr_t)main;
+    const uintptr_t fw_addr = (uintptr_t)fw_info;
+
+    print_instruction("main", main_addr, main_addr & ~1u);
+    print_instruction("fw_info", fw_addr, fw_addr & ~1u);
     printf("commands        0x%08" PRIxPTR "\n", (uintptr_t)commands);
     for (uint i = 0; i < command_count; i++)
     {
