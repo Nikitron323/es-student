@@ -3,65 +3,65 @@
 устройство: 2e8a:000a
 серийный номер: 500315196058780C
 порт: /dev/ttyACM0
-начало: 2026-12-14T14:14:21
-   0.000 --> fw_info
+начало: 2026-12-14T14:23:15
+   0.001 --> fw_info
    0.001 <-- fw_info
-   0.001 <-- main            0x10000755  0xb570
-   0.001 <-- fw_info         0x100002d5  0xb510
+   0.002 <-- main            0x10000755  0xb570
+   0.002 <-- fw_info         0x100002d5  0xb510
    0.002 <-- commands        0x10008934
-   0.002 <-- - enable        0x10000629
-   0.002 <-- - disable       0x10000601
+   0.003 <-- - enable        0x10000629
+   0.003 <-- - disable       0x10000601
    0.003 <-- - info          0x100007bd
    0.003 <-- - version       0x10000939
    0.003 <-- - ping          0x100005f1
    0.004 <-- - mem_info      0x100003c9
    0.004 <-- - fw_info       0x100002d5
    0.004 <-- - dev_info      0x1000083d
-   0.005 <-- - boot_info     0x10000549
-   0.005 <-- DEVICE_PROJECT  0x10007688  211-command-usb
+   0.004 <-- - boot_info     0x10000549
+   0.004 <-- DEVICE_PROJECT  0x10007688  211-command-usb
    0.005 <-- DEVICE_BOARD    0x100076b4  pico
-   0.006 <-- data_variable   0x20000c00  101
-   0.006 <-- bss_variable    0x20001900  1
-   0.006 <-- stack_variable  0x20041fcc  1946
-   0.007 <-- heap_variable   0x20002018  1951
-   2.009 --> fw_info
-   2.010 <-- fw_info
-   2.010 <-- main            0x10000755  0xb570
+   0.005 <-- data_variable   0x20000c00  101
+   0.005 <-- bss_variable    0x20001900  1
+   0.005 <-- stack_variable  0x20041fcc  1946
+   0.006 <-- heap_variable   0x20002018  1951
+   2.008 --> fw_info
+   2.008 <-- fw_info
+   2.009 <-- main            0x10000755  0xb570
    2.010 <-- fw_info         0x100002d5  0xb510
    2.010 <-- commands        0x10008934
-   2.011 <-- - enable        0x10000629
+   2.010 <-- - enable        0x10000629
    2.011 <-- - disable       0x10000601
    2.011 <-- - info          0x100007bd
-   2.011 <-- - version       0x10000939
-   2.011 <-- - ping          0x100005f1
+   2.012 <-- - version       0x10000939
+   2.012 <-- - ping          0x100005f1
    2.012 <-- - mem_info      0x100003c9
-   2.012 <-- - fw_info       0x100002d5
-   2.012 <-- - dev_info      0x1000083d
-   2.012 <-- - boot_info     0x10000549
-   2.013 <-- DEVICE_PROJECT  0x10007688  211-command-usb
-   2.013 <-- DEVICE_BOARD    0x100076b4  pico
-   2.013 <-- data_variable   0x20000c00  102
-   2.013 <-- bss_variable    0x20001900  2
-   2.014 <-- stack_variable  0x20041fcc  1946
-   2.014 <-- heap_variable   0x20002018  1951
-   4.017 --> fw_info
-   4.018 <-- fw_info
-   4.018 <-- main            0x10000755  0xb570
-   4.018 <-- fw_info         0x100002d5  0xb510
-   4.019 <-- commands        0x10008934
-   4.019 <-- - enable        0x10000629
-   4.019 <-- - disable       0x10000601
-   4.020 <-- - info          0x100007bd
-   4.020 <-- - version       0x10000939
-   4.020 <-- - ping          0x100005f1
-   4.021 <-- - mem_info      0x100003c9
-   4.021 <-- - fw_info       0x100002d5
-   4.021 <-- - dev_info      0x1000083d
-   4.021 <-- - boot_info     0x10000549
-   4.022 <-- DEVICE_PROJECT  0x10007688  211-command-usb
-   4.022 <-- DEVICE_BOARD    0x100076b4  pico
-   4.022 <-- data_variable   0x20000c00  103
-   4.022 <-- bss_variable    0x20001900  3
-   4.023 <-- stack_variable  0x20041fcc  1946
-   4.023 <-- heap_variable   0x20002018  1951
+   2.013 <-- - fw_info       0x100002d5
+   2.013 <-- - dev_info      0x1000083d
+   2.013 <-- - boot_info     0x10000549
+   2.014 <-- DEVICE_PROJECT  0x10007688  211-command-usb
+   2.015 <-- DEVICE_BOARD    0x100076b4  pico
+   2.016 <-- data_variable   0x20000c00  102
+   2.016 <-- bss_variable    0x20001900  2
+   2.017 <-- stack_variable  0x20041fcc  1946
+   2.017 <-- heap_variable   0x20002018  1951
+   4.019 --> fw_info
+   4.019 <-- fw_info
+   4.020 <-- main            0x10000755  0xb570
+   4.021 <-- fw_info         0x100002d5  0xb510
+   4.021 <-- commands        0x10008934
+   4.022 <-- - enable        0x10000629
+   4.022 <-- - disable       0x10000601
+   4.023 <-- - info          0x100007bd
+   4.023 <-- - version       0x10000939
+   4.024 <-- - ping          0x100005f1
+   4.024 <-- - mem_info      0x100003c9
+   4.025 <-- - fw_info       0x100002d5
+   4.025 <-- - dev_info      0x1000083d
+   4.025 <-- - boot_info     0x10000549
+   4.026 <-- DEVICE_PROJECT  0x10007688  211-command-usb
+   4.027 <-- DEVICE_BOARD    0x100076b4  pico
+   4.027 <-- data_variable   0x20000c00  103
+   4.028 <-- bss_variable    0x20001900  3
+   4.028 <-- stack_variable  0x20041fcc  1946
+   4.029 <-- heap_variable   0x20002018  1951
 итог: отправлено команд 3, принято строк 57

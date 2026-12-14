@@ -62,7 +62,7 @@ static void handle_command(const char *command)
 static void poll_command(void)
 {
     static char line[64];
-    static size_t length;
+    static size_t line_length;
     static bool overflow;
 
     int input = getchar_timeout_us(0);
@@ -70,7 +70,7 @@ static void poll_command(void)
     {
         if (input == '\r' || input == '\n')
         {
-            if (length != 0 || overflow)
+            if (line_length != 0 || overflow)
             {
                 puts("");
                 if (overflow)
@@ -79,19 +79,19 @@ static void poll_command(void)
                 }
                 else
                 {
-                    line[length] = '\0';
+                    line[line_length] = '\0';
                     handle_command(line);
                 }
-                length = 0;
+                line_length = 0;
                 overflow = false;
             }
         }
         else if (input >= ' ' && input <= '~')
         {
             putchar(input);
-            if (length < sizeof line - 1)
+            if (line_length < sizeof line - 1)
             {
-                line[length++] = (char)input;
+                line[line_length++] = (char)input;
             }
             else
             {
