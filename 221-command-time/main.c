@@ -14,17 +14,28 @@
 // At roughly 500 cycles per term and 125 MHz, a million terms take about 4 s.
 #define CALC_PI_TERMS 1000000
 
-static void calc_pi(void)
+static double calc_pi(void)
 {
-    const uint64_t started = time_us_64();
     double sum = 0.0;
+
     for (unsigned term = 0; term < CALC_PI_TERMS; term += 2)
     {
         sum += 1.0 / (2u * term + 1u) - 1.0 / (2u * term + 3u);
     }
-    volatile double pi = 4.0 * sum;
+
+    return 4.0 * sum;
+}
+
+static void cmd_calc_pi(void)
+{
+    const uint64_t started = time_us_64();
+
+    volatile double pi = calc_pi();
+
     const uint64_t elapsed = time_us_64() - started;
-    printf("pi: %.8f\ntime: %llu ms\n", pi, (unsigned long long)(elapsed / 1000u));
+
+    printf("pi: %.8f\ntime: %llu ms\n",
+           pi, (unsigned long long)(elapsed / 1000u));
 }
 
 static void main_time_exec(void)
@@ -50,7 +61,7 @@ const struct command_t commands[] = {
     {"ping", ping},
     {"clk_info", clk_info},
     {"uptime", uptime},
-    {"calc_pi", calc_pi},
+    {"calc_pi", cmd_calc_pi},
     {"main_time_exec", main_time_exec},
     {"main_time_reset", main_time_reset},
     {"clk_sys_low", clk_sys_low},
