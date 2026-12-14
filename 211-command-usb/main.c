@@ -48,12 +48,10 @@ static void handle_command(const char *command)
     {
         if (strcmp(command, commands[index].name) == 0)
         {
-            command_handler_t handler = commands[index].handler;
-            if (handler != NULL)
+            if (commands[index].handler != NULL)
             {
-                handler();
+                commands[index].handler();
             }
-            return;
         }
     }
     LOG_ERR("unknown command: %s\n", command);
