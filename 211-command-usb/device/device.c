@@ -42,7 +42,7 @@ struct info_t device_card = {
 
 void dev_info(void)
 {
-    printf("struct address size offset value");
+    printf("struct address size offset value\n");
     printf("device_card 0x%08" PRIxPTR " %zu\n",
            (uintptr_t)&device_card, sizeof(device_card));
     printf("- %-13s 0x%08" PRIxPTR " %5zu %6zu 0x%08" PRIx32 "\n",
